@@ -16,7 +16,8 @@ spec:
       - name: yc-registry-secret
       containers:
       - name: diploma-app
-        image: cr.yandex/crpgqe5teq2jmkspnl6e/diploma-app:v1.0.1
+        image: cr.yandex/crpgqe5teq2jmkspnl6e/diploma-app:v1.0.3
+        imagePullPolicy: Always  # <-- ВАЖНО: всегда тянуть свежий образ
         ports:
         - containerPort: 80
 ---
