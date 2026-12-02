@@ -16,7 +16,7 @@ spec:
       - name: yc-registry-secret
       containers:
       - name: diploma-app
-        image: cr.yandex/crpgqe5teq2jmkspnl6e/diploma-app:v1.0.0
+        image: cr.yandex/crpgqe5teq2jmkspnl6e/diploma-app:v1.0.1
         ports:
         - containerPort: 80
 ---
