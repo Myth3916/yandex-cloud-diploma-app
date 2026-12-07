@@ -26,4 +26,5 @@ jobs:
       with:
         context: .
         push: true
+        platforms: linux/amd64
         tags: cr.yandex/crpgqe5teq2jmkspnl6e/diploma-app:${{ github.sha }}
