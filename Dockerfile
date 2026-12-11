@@ -1,5 +1,4 @@
 FROM nginx:1.25-alpine
-COPY index.html /usr/share/nginx/html/index.html
+COPY --chmod=644 index.html /usr/share/nginx/html/index.html
 COPY default.conf /etc/nginx/conf.d/default.conf
-RUN chmod 644 /usr/share/nginx/html/index.html
 EXPOSE 80
